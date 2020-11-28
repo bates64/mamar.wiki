@@ -11,7 +11,7 @@ This feature is only supported in the desktop version of Mamar, **not** the [web
 2. Set up the Project64 client script [following the installation steps here](https://github.com/nanaian/mamar/tree/main/client/project64).
 3. Open Paper Mario (U) in Project64.
 4. In Project64, go to _Debugger_ - _Scripts..._ and double-click **mamar.js**.
-5. Back in Mamar, press _Open File..._ and open a BGM file. If the file was valid, you should be `Ok(...)` in the viewer:
+5. Back in Mamar, press _Open File..._ and open a BGM file (currently must be less than 23 K). If the file was valid, you should be `Ok(...)` in the viewer:
 
 ![](https://media.discordapp.net/attachments/573572853065318410/782254068215185428/unknown.png)
 
