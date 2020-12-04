@@ -1,20 +1,19 @@
 This guide explains how to have Mamar communicate with [Project64](https://www.pj64-emu.com/) to play songs without recompiling the game.
 
-This feature is only supported in the desktop version of Mamar, **not** the [web version](https://bgm.imalex.xyz).
+This feature is only supported in the [desktop version](https://github.com/nanaian/mamar/releases) of Mamar, **not** the [web version](https://bgm.imalex.xyz).
 
-### Process
+### Setup
 
-1. Open Mamar and click _Start emulator server_. You may need to give it permission in your OS.
+Copy or [symlink](https://www.howtogeek.com/howto/16226/) [`papermario-hot-reload.js`](papermario-hot-reload.js) to `C:\Program Files (x86)\Project64 2.3\Scripts\papermario-hot-reload.js` (if you're using a portable build of Project64, you need to find where it is extracted). You may need to create the `Scripts` directory.
 
-![](https://media.discordapp.net/attachments/573572853065318410/782253379207299123/unknown.png)
+Make sure Project64 is using the interpreter core (_Options_ - _Advanced_ - _Always use interpreter core_).
 
-2. Set up the Project64 client script [following the installation steps here](https://github.com/nanaian/mamar/tree/main/client/project64).
-3. Open Paper Mario (U) in Project64.
-4. In Project64, go to _Debugger_ - _Scripts..._ and double-click **mamar.js**.
-5. Back in Mamar, press _Open File..._ and open a BGM file (currently must be less than 23 K). If the file was valid, you should be `Ok(...)` in the viewer:
+### Usage
 
-![](https://media.discordapp.net/attachments/573572853065318410/782254068215185428/unknown.png)
+Open Mamar and click _Start hot-reload server_. You may need to give it permission to start a local server.
 
-6. In-game, go to somewhere where the music won't change automatically, such as the file select. Then, hit _Send to emulator_ in Mamar.
+In Project64, open Paper Mario (U), then go to _Debugger_ - _Scripts..._ and double-click on **papermario-hot-reload.js**. If you get a pop-up saying "readex error," it means it is unable to connect to Mamar.
 
-7. After a few seconds, the emulator should begin playing the song you have open in Mamar.
+Back in Mamar, open your song of choice. Press _Play in emulator_ to have it play in-game.
+
+If, for any reason, you restart Mamar, you'll need to re-run the Project64 script by double-clicking it in _Debugger_ - _Scripts..._ again.
