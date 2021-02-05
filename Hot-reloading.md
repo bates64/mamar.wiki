@@ -4,7 +4,7 @@ This feature is only supported in the [desktop version](https://github.com/nanai
 
 ### Setup
 
-Copy or [symlink](https://www.howtogeek.com/howto/16226/) [`papermario-hot-reload.js`](papermario-hot-reload.js) to `C:\Program Files (x86)\Project64 2.3\Scripts\papermario-hot-reload.js` (if you're using a portable build of Project64, you need to find where it is extracted). You may need to create the `Scripts` directory.
+Copy or [symlink](https://www.howtogeek.com/howto/16226/) [`papermario-hot-reload.js`](https://raw.githubusercontent.com/pmret/hot-reload/main/project64/papermario-hot-reload.js) to `C:\Program Files (x86)\Project64 2.3\Scripts\papermario-hot-reload.js` (if you're using a portable build of Project64, you need to find where it is extracted). You may need to create the `Scripts` directory.
 
 Make sure Project64 is using the interpreter core (_Options_ - _Advanced_ - _Always use interpreter core_).
 
