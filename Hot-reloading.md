@@ -16,4 +16,4 @@ In Project64, open Paper Mario (U), then go to _Debugger_ - _Scripts..._ and dou
 
 In Mamar, open your song of choice. Press _Play_ to have it play in-game.
 
-If, for any reason, you restart Mamar or Project64, you'll need to re-run both the Project64 script by double-clicking it in _Debugger_ - _Scripts..._ again and Mamar.
+If, for any reason, you restart Mamar or Project64, you'll need to re-run both the Project64 script by double-clicking it in _Debugger_ - _Scripts..._ again and Mamar. (Opening a new ROM in Project64 doesn't reset the connection, only closing the entire program.)
