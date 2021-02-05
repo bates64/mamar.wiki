@@ -10,6 +10,8 @@ Make sure Project64 is using the interpreter core (_Options_ - _Advanced_ - _Alw
 
 ### Usage
 
+Make sure Mamar is running.
+
 In Project64, open Paper Mario (U), then go to _Debugger_ - _Scripts..._ and double-click on **papermario-hot-reload.js**. If you get a pop-up saying "readex error," it means it is unable to connect to Mamar.
 
 In Mamar, open your song of choice. Press _Play_ to have it play in-game.
