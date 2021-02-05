@@ -1,7 +1,5 @@
 This guide explains how to have Mamar communicate with [Project64](https://www.pj64-emu.com/) to play songs without recompiling the game.
 
-This feature is only supported in the [desktop version](https://github.com/nanaian/mamar/releases) of Mamar, **not** the [web version](https://bgm.imalex.xyz).
-
 ### Setup
 
 Copy or [symlink](https://www.howtogeek.com/howto/16226/) [`papermario-hot-reload.js`](https://raw.githubusercontent.com/pmret/hot-reload/main/project64/papermario-hot-reload.js) to `C:\Program Files (x86)\Project64 2.3\Scripts\papermario-hot-reload.js` (if you're using a portable build of Project64, you need to find where it is extracted). You may need to create the `Scripts` directory.
